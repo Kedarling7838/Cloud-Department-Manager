@@ -141,6 +141,11 @@ async function seedDatabase() {
     { department: "academics", title: "Research Grants", content: "Confidential research grant allocations.", sensitivityLevel: "confidential" },
     { department: "academics", title: "Student Enrollment Data", content: "List of all students enrolled in the current semester.", sensitivityLevel: "internal" },
     { department: "academics", title: "Academic Calendar", content: "Important dates for holidays and events.", sensitivityLevel: "public" },
+    { department: "academics", title: "Library Resource Guide", content: "Guide to digital and physical library resources.", sensitivityLevel: "public" },
+    { department: "academics", title: "Faculty Training Workshop", content: "Confidential training materials for new faculty members.", sensitivityLevel: "restricted" },
+    { department: "academics", title: "Course Feedback Analysis", content: "Summary of student feedback for current semester courses.", sensitivityLevel: "internal" },
+    { department: "academics", title: "Internship Program Details", content: "Details of internship opportunities for students.", sensitivityLevel: "public" },
+    { department: "academics", title: "Departmental Meeting Minutes", content: "Confidential minutes from the last departmental meeting.", sensitivityLevel: "confidential" },
     
     // Exams
     { department: "exams", title: "Final Exam Schedule", content: "Dates and timings for end-semester exams.", sensitivityLevel: "public" },
@@ -148,6 +153,11 @@ async function seedDatabase() {
     { department: "exams", title: "Question Paper Bank", content: "Secure repository of upcoming exam papers.", sensitivityLevel: "restricted" },
     { department: "exams", title: "Internal Assessment Marks", content: "Record of marks obtained in internal assessments.", sensitivityLevel: "restricted" },
     { department: "exams", title: "Exam Result Analysis", content: "Statistical analysis of overall performance.", sensitivityLevel: "internal" },
+    { department: "exams", title: "Revaluation Request Status", content: "Current status of revaluation applications.", sensitivityLevel: "internal" },
+    { department: "exams", title: "Hall Ticket Generation Info", content: "Process and deadlines for hall ticket generation.", sensitivityLevel: "public" },
+    { department: "exams", title: "Invigilation Duty List", content: "Schedule of faculty members assigned for invigilation.", sensitivityLevel: "internal" },
+    { department: "exams", title: "Exam Malpractice Records", content: "Secure records of reported malpractice incidents.", sensitivityLevel: "restricted" },
+    { department: "exams", title: "Graduation Eligibility List", content: "Preliminary list of students eligible for graduation.", sensitivityLevel: "internal" },
 
     // Finance
     { department: "finance", title: "Q1 Budget Report", content: "Summary of Q1 expenses and revenue.", sensitivityLevel: "internal" },
@@ -155,6 +165,11 @@ async function seedDatabase() {
     { department: "finance", title: "Staff Payroll", content: "Salary details for all employees.", sensitivityLevel: "restricted" },
     { department: "finance", title: "Investment Portfolio", content: "Details of long-term investments and returns.", sensitivityLevel: "restricted" },
     { department: "finance", title: "Maintenance Expenses", content: "Quarterly expenditure on infrastructure maintenance.", sensitivityLevel: "internal" },
+    { department: "finance", title: "Scholarship Disbursement", content: "Record of scholarships awarded and disbursed.", sensitivityLevel: "confidential" },
+    { department: "finance", title: "Vendor Payment Status", content: "Current status of outstanding vendor invoices.", sensitivityLevel: "internal" },
+    { department: "finance", title: "Annual Audit Preparation", content: "Confidential documents for the upcoming annual audit.", sensitivityLevel: "restricted" },
+    { department: "finance", title: "Fixed Asset Register", content: "Inventory and valuation of all institutional assets.", sensitivityLevel: "internal" },
+    { department: "finance", title: "Procurement Request Log", content: "Summary of recent purchase requests from departments.", sensitivityLevel: "internal" },
   ];
 
   for (const record of records) {
