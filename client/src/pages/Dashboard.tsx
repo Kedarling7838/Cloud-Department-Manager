@@ -47,7 +47,7 @@ export default function Dashboard() {
     // If not admin, the backend already filters, so we just show what we have
     const matchesDept = user.role === 'admin' 
       ? (selectedDept === 'all' || record.department === selectedDept)
-      : true;
+      : (record.department === user.role);
 
     return matchesSearch && matchesDept;
   });

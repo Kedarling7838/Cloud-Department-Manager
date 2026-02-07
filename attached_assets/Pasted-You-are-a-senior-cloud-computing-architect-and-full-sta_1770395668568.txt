@@ -1,0 +1,141 @@
+You are a senior cloud computing architect and full-stack developer.
+
+Build a complete beginner-friendly mini project titled
+“Data Isolation and Privacy in Multi-Department Cloud Systems”
+for an MCA 3rd Semester student (GM University, FCIT – MCA) under the subject Cloud Computing.
+
+Technology stack:
+
+Backend: Python Flask
+
+Database: SQLite
+
+Frontend: HTML, CSS, JavaScript, Bootstrap, and icons
+
+Important constraints:
+
+All code must be provided in a single app.py file.
+
+Use render_template_string for all HTML pages.
+
+No user registration, only predefined users.
+
+Functional requirements:
+
+Login system with predefined users and roles:
+
+academics_user
+
+exams_user
+
+finance_user
+
+admin_user
+
+Pages:
+
+Home page with cloud-themed background video
+
+Login page
+
+Role-based dashboard
+
+Logout
+
+Role-based dashboards with dynamic features:
+
+Academics dashboard:
+
+Add subjects dynamically
+
+View subject list
+
+Filter subjects by name
+
+Exams dashboard:
+
+Add student marks
+
+View marks
+
+Filter by subject or student
+
+Finance dashboard:
+
+Add fee records
+
+View fees
+
+Filter by student
+
+Admin dashboard:
+
+View all users
+
+View activity logs
+
+Data isolation:
+
+Academics users access only subjects table
+
+Exams users access only marks table
+
+Finance users access only fees table
+
+Admin users access logs and users
+
+Security and access:
+
+Session-based authentication
+
+Role-based access to routes
+
+Unauthorized access must redirect to login
+
+UI requirements:
+
+Use Bootstrap for layout and styling
+
+Use icons
+
+Make the UI interactive with forms and filters
+
+Database:
+
+SQLite database initialized inside app.py
+
+Tables:
+
+users
+
+subjects
+
+marks
+
+fees
+
+logs
+
+Output requirements:
+
+Generate only one file: app.py
+
+The file must be fully runnable
+
+Include sample login credentials
+
+Code must be simple, readable, and beginner-friendly
+
+The project must clearly demonstrate:
+
+Multi-department cloud access
+
+Data isolation
+
+Privacy
+
+Role-based dashboards
+
+Cloud computing concepts
+
+Do not generate explanation, generate only the final runnable app.py file and short run instructions.
