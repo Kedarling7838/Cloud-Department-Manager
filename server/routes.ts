@@ -139,16 +139,22 @@ async function seedDatabase() {
     { department: "academics", title: "Course Syllabus 2024", content: "Updated syllabus for all departments.", sensitivityLevel: "public" },
     { department: "academics", title: "Faculty List", content: "Contact details of all faculty members.", sensitivityLevel: "internal" },
     { department: "academics", title: "Research Grants", content: "Confidential research grant allocations.", sensitivityLevel: "confidential" },
+    { department: "academics", title: "Student Enrollment Data", content: "List of all students enrolled in the current semester.", sensitivityLevel: "internal" },
+    { department: "academics", title: "Academic Calendar", content: "Important dates for holidays and events.", sensitivityLevel: "public" },
     
     // Exams
     { department: "exams", title: "Final Exam Schedule", content: "Dates and timings for end-semester exams.", sensitivityLevel: "public" },
     { department: "exams", title: "Student Grades - Sem 3", content: "Confidential student performance data.", sensitivityLevel: "restricted" },
     { department: "exams", title: "Question Paper Bank", content: "Secure repository of upcoming exam papers.", sensitivityLevel: "restricted" },
+    { department: "exams", title: "Internal Assessment Marks", content: "Record of marks obtained in internal assessments.", sensitivityLevel: "restricted" },
+    { department: "exams", title: "Exam Result Analysis", content: "Statistical analysis of overall performance.", sensitivityLevel: "internal" },
 
     // Finance
     { department: "finance", title: "Q1 Budget Report", content: "Summary of Q1 expenses and revenue.", sensitivityLevel: "internal" },
     { department: "finance", title: "Tuition Fee Collection", content: "Status of fee payments by students.", sensitivityLevel: "confidential" },
     { department: "finance", title: "Staff Payroll", content: "Salary details for all employees.", sensitivityLevel: "restricted" },
+    { department: "finance", title: "Investment Portfolio", content: "Details of long-term investments and returns.", sensitivityLevel: "restricted" },
+    { department: "finance", title: "Maintenance Expenses", content: "Quarterly expenditure on infrastructure maintenance.", sensitivityLevel: "internal" },
   ];
 
   for (const record of records) {
