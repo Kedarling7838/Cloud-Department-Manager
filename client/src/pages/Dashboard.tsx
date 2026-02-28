@@ -25,17 +25,18 @@ export default function Dashboard() {
   const [search, setSearch] = useState("");
   const [selectedDept, setSelectedDept] = useState<string>("all");
 
+  // Redirect if not logged in
+  if (!isAuthLoading && !user) {
+    setLocation("/login");
+    return null;
+  }
+
   if (isAuthLoading) {
     return (
       <div className="flex items-center justify-center min-h-screen">
         <Loader2 className="w-8 h-8 animate-spin text-primary" />
       </div>
     );
-  }
-
-  if (!user) {
-    setLocation("/login");
-    return null;
   }
 
   // Filter records based on search and (if admin) selected tab

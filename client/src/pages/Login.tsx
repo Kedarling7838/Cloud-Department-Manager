@@ -28,12 +28,6 @@ export default function Login() {
   const [, setLocation] = useLocation();
   const [activeTab, setActiveTab] = useState("form");
 
-  // Redirect if already logged in
-  if (user) {
-    setLocation("/dashboard");
-    return null;
-  }
-
   const form = useForm<z.infer<typeof loginSchema>>({
     resolver: zodResolver(loginSchema),
     defaultValues: {
@@ -41,6 +35,12 @@ export default function Login() {
       password: "",
     },
   });
+
+  // Redirect if already logged in
+  if (user) {
+    setLocation("/dashboard");
+    return null;
+  }
 
   async function onSubmit(values: z.infer<typeof loginSchema>) {
     try {
